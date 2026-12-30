@@ -1,4 +1,4 @@
-FROM ruby:3.2.6-bullseye
+FROM ruby:3.3-bookworm
 
 ENV RUBYOPT="-KU -E utf-8:utf-8"
 EXPOSE 4000
