@@ -4,7 +4,7 @@ title: "About"
 # subheadline: "ToDo-List &amp; Ideas"
 # teaser: "Here are some ideas and features I want to implement in the future."
 header:
-   image_fullwidth: "header_roadmap_3.jpg"
+   # image_fullwidth: "header_roadmap_3.jpg"
 sidebar: false
 meta_description: You know network documentation is important, I know documentation is important. SYDI will help you get started.
 permalink: "/about/"
